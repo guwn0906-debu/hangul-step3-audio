@@ -1,0 +1,177 @@
+{
+  "base_url": "https://guwn0906-debu.github.io/hangul-step3-audio",
+  "anchors": [
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-01",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-02",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-03",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-04",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-05",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-06",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-07",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-08",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-09",
+    "https://guwn0906-debu.github.io/hangul-step3-audio/#story-10"
+  ],
+  "tracks": {
+    "story01_normal.mp3": {
+      "story": 1,
+      "kind": "A",
+      "seconds": 80.75,
+      "bytes": 1293208,
+      "en_title": "Morning at the Café",
+      "heading": "아침 카페"
+    },
+    "story01_slow.mp3": {
+      "story": 1,
+      "kind": "B",
+      "seconds": 97.17,
+      "bytes": 1555687,
+      "en_title": "Morning at the Café",
+      "heading": "아침 카페"
+    },
+    "story02_normal.mp3": {
+      "story": 2,
+      "kind": "A",
+      "seconds": 97.29,
+      "bytes": 1557776,
+      "en_title": "A Subway Ride into the City",
+      "heading": "지하철로 시내에 가요"
+    },
+    "story02_slow.mp3": {
+      "story": 2,
+      "kind": "B",
+      "seconds": 120.05,
+      "bytes": 1921819,
+      "en_title": "A Subway Ride into the City",
+      "heading": "지하철로 시내에 가요"
+    },
+    "story03_normal.mp3": {
+      "story": 3,
+      "kind": "A",
+      "seconds": 81.65,
+      "bytes": 1307419,
+      "en_title": "A Snack at the Convenience Store",
+      "heading": "편의점 간식"
+    },
+    "story03_slow.mp3": {
+      "story": 3,
+      "kind": "B",
+      "seconds": 103.73,
+      "bytes": 1660594,
+      "en_title": "A Snack at the Convenience Store",
+      "heading": "편의점 간식"
+    },
+    "story04_normal.mp3": {
+      "story": 4,
+      "kind": "A",
+      "seconds": 94.98,
+      "bytes": 1520996,
+      "en_title": "The Umbrella on a Rainy Day",
+      "heading": "비 오는 날의 우산"
+    },
+    "story04_slow.mp3": {
+      "story": 4,
+      "kind": "B",
+      "seconds": 107.84,
+      "bytes": 1726632,
+      "en_title": "The Umbrella on a Rainy Day",
+      "heading": "비 오는 날의 우산"
+    },
+    "story05_normal.mp3": {
+      "story": 5,
+      "kind": "A",
+      "seconds": 92.8,
+      "bytes": 1485887,
+      "en_title": "A Weekend Walk by the Han River",
+      "heading": "주말 한강 산책"
+    },
+    "story05_slow.mp3": {
+      "story": 5,
+      "kind": "B",
+      "seconds": 110.89,
+      "bytes": 1775533,
+      "en_title": "A Weekend Walk by the Han River",
+      "heading": "주말 한강 산책"
+    },
+    "story06_normal.mp3": {
+      "story": 6,
+      "kind": "A",
+      "seconds": 99.93,
+      "bytes": 1599990,
+      "en_title": "The Neighborhood Snack Shop",
+      "heading": "동네 분식집"
+    },
+    "story06_slow.mp3": {
+      "story": 6,
+      "kind": "B",
+      "seconds": 116.13,
+      "bytes": 1859125,
+      "en_title": "The Neighborhood Snack Shop",
+      "heading": "동네 분식집"
+    },
+    "story07_normal.mp3": {
+      "story": 7,
+      "kind": "A",
+      "seconds": 91.71,
+      "bytes": 1468333,
+      "en_title": "The Birthday Cake",
+      "heading": "생일 케이크"
+    },
+    "story07_slow.mp3": {
+      "story": 7,
+      "kind": "B",
+      "seconds": 110.94,
+      "bytes": 1775951,
+      "en_title": "The Birthday Cake",
+      "heading": "생일 케이크"
+    },
+    "story08_normal.mp3": {
+      "story": 8,
+      "kind": "A",
+      "seconds": 95.69,
+      "bytes": 1532281,
+      "en_title": "The Neighborhood Bookstore",
+      "heading": "동네 서점"
+    },
+    "story08_slow.mp3": {
+      "story": 8,
+      "kind": "B",
+      "seconds": 116.62,
+      "bytes": 1867066,
+      "en_title": "The Neighborhood Bookstore",
+      "heading": "동네 서점"
+    },
+    "story09_normal.mp3": {
+      "story": 9,
+      "kind": "A",
+      "seconds": 99.72,
+      "bytes": 1596647,
+      "en_title": "Walking the Dog",
+      "heading": "반려동물 산책"
+    },
+    "story09_slow.mp3": {
+      "story": 9,
+      "kind": "B",
+      "seconds": 116.06,
+      "bytes": 1857871,
+      "en_title": "Walking the Dog",
+      "heading": "반려동물 산책"
+    },
+    "story10_normal.mp3": {
+      "story": 10,
+      "kind": "A",
+      "seconds": 96.15,
+      "bytes": 1539386,
+      "en_title": "Watching the Stars at Night",
+      "heading": "밤하늘 별 보기"
+    },
+    "story10_slow.mp3": {
+      "story": 10,
+      "kind": "B",
+      "seconds": 113.1,
+      "bytes": 1810642,
+      "en_title": "Watching the Stars at Night",
+      "heading": "밤하늘 별 보기"
+    }
+  }
+}
